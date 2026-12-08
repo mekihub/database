@@ -1,3 +1,49 @@
 {
-  "apps": []
+  "apps": [
+    {
+      "id": "cnubdqze5m",
+      "slug": "melolo-mod",
+      "name": "Melolo mod",
+      "description": "",
+      "photoUrl": "https://raw.githubusercontent.com/mekihub/database/main/photos/cnubdqze5m.png",
+      "apkParts": [
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-0",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-1",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-2",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-3",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-4",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-5",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-6",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-7",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-8",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-9",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-10",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-11",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-12",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-13",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-14",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-15",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-16",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-17",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-18",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-19",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-20",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-21",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-22",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-23",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-24",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-25",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-26",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-27",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-28",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-29",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-30",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-31",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-32",
+        "https://raw.githubusercontent.com/mekihub/database/main/apk-parts/cnubdqze5m/part-33"
+      ],
+      "size": 105808197,
+      "createdAt": "2026-12-08T21:04:35.066Z"
+    }
+  ]
 }
