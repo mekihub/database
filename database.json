@@ -1,9 +1,9 @@
 {
-  "total": 23,
-  "web": 8,
+  "total": 24,
+  "web": 9,
   "url": 15,
   "categories": {
-    "maker": 1,
+    "maker": 2,
     "stalker": 18,
     "games": 4
   },
@@ -16,8 +16,9 @@
     "games/susunkata": 1,
     "stalker/github": 2,
     "stalker/youtube": 3,
-    "games/tekateki": 1
+    "games/tekateki": 1,
+    "maker/bratanime": 1
   },
-  "updated": "2026-12-09T09:48:43.994Z",
+  "updated": "2026-12-09T09:52:39.306Z",
   "users": ["f4e98285c272","54b390c71292","710956902f3f","7e8c3bc55091","7c1c075dd4e0","c0ce6146d147","94a5129835b7"]
 }
