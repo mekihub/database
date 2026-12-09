@@ -1,13 +1,13 @@
 {
-  "total": 28,
-  "web": 11,
+  "total": 29,
+  "web": 12,
   "url": 17,
   "categories": {
     "maker": 4,
     "stalker": 18,
     "games": 4,
     "search": 1,
-    "information": 1
+    "information": 2
   },
   "endpoints": {
     "maker/fakelobyml": 1,
@@ -21,8 +21,8 @@
     "games/tekateki": 1,
     "maker/bratanime": 3,
     "search/tiktok": 1,
-    "information/curs": 1
+    "information/curs": 2
   },
-  "updated": "2026-12-09T09:56:07.605Z",
+  "updated": "2026-12-09T09:56:30.403Z",
   "users": ["f4e98285c272","54b390c71292","710956902f3f","7e8c3bc55091","7c1c075dd4e0","c0ce6146d147","94a5129835b7","5a41427364ee"]
 }
