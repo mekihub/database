@@ -1,10 +1,10 @@
 {
-  "total": 17,
+  "total": 18,
   "web": 7,
-  "url": 10,
+  "url": 11,
   "categories": {
     "maker": 1,
-    "stalker": 13,
+    "stalker": 14,
     "games": 3
   },
   "endpoints": {
@@ -14,9 +14,9 @@
     "games/asahotak": 1,
     "games/siapakahaku": 1,
     "games/susunkata": 1,
-    "stalker/github": 1,
+    "stalker/github": 2,
     "stalker/youtube": 3
   },
-  "updated": "2026-12-09T09:42:33.142Z",
+  "updated": "2026-12-09T09:43:04.068Z",
   "users": ["f4e98285c272","54b390c71292","710956902f3f","7e8c3bc55091"]
 }
