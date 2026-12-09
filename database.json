@@ -1,6 +1,6 @@
 {
-  "total": 37,
-  "web": 17,
+  "total": 38,
+  "web": 18,
   "url": 20,
   "categories": {
     "maker": 8,
@@ -9,7 +9,7 @@
     "search": 1,
     "information": 3,
     "tools": 1,
-    "berita": 1
+    "berita": 2
   },
   "endpoints": {
     "maker/fakelobyml": 1,
@@ -27,8 +27,9 @@
     "information/jadwalbola": 1,
     "maker/fakebank-jago": 1,
     "tools/emojigif": 1,
-    "berita/antara": 1
+    "berita/antara": 1,
+    "berita/ffnews": 1
   },
-  "updated": "2026-12-09T13:44:00.840Z",
+  "updated": "2026-12-09T13:44:17.457Z",
   "users": ["f4e98285c272","54b390c71292","710956902f3f","7e8c3bc55091","7c1c075dd4e0","c0ce6146d147","94a5129835b7","5a41427364ee","2f2101cfd3e1","ab037e28af1c","889c6bd147cf","0b6289c97c42","2e38872bba02","856dc28efcf3"]
 }
