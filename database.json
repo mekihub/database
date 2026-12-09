@@ -1,11 +1,11 @@
 {
-  "total": 19,
-  "web": 7,
+  "total": 20,
+  "web": 8,
   "url": 12,
   "categories": {
     "maker": 1,
     "stalker": 15,
-    "games": 3
+    "games": 4
   },
   "endpoints": {
     "maker/fakelobyml": 1,
@@ -15,8 +15,9 @@
     "games/siapakahaku": 1,
     "games/susunkata": 1,
     "stalker/github": 2,
-    "stalker/youtube": 3
+    "stalker/youtube": 3,
+    "games/tekateki": 1
   },
-  "updated": "2026-12-09T09:45:14.686Z",
-  "users": ["f4e98285c272","54b390c71292","710956902f3f","7e8c3bc55091","7c1c075dd4e0","c0ce6146d147"]
+  "updated": "2026-12-09T09:45:50.668Z",
+  "users": ["f4e98285c272","54b390c71292","710956902f3f","7e8c3bc55091","7c1c075dd4e0","c0ce6146d147","94a5129835b7"]
 }
