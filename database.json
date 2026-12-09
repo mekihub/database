@@ -1,11 +1,11 @@
 {
-  "total": 30,
-  "web": 13,
+  "total": 31,
+  "web": 14,
   "url": 17,
   "categories": {
     "maker": 4,
     "stalker": 18,
-    "games": 4,
+    "games": 5,
     "search": 1,
     "information": 3
   },
@@ -13,7 +13,7 @@
     "maker/fakelobyml": 1,
     "stalker/tiktok": 6,
     "stalker/roblox": 7,
-    "games/asahotak": 1,
+    "games/asahotak": 2,
     "games/siapakahaku": 1,
     "games/susunkata": 1,
     "stalker/github": 2,
@@ -24,6 +24,6 @@
     "information/curs": 2,
     "information/jadwalbola": 1
   },
-  "updated": "2026-12-09T10:09:05.427Z",
+  "updated": "2026-12-09T10:09:16.770Z",
   "users": ["f4e98285c272","54b390c71292","710956902f3f","7e8c3bc55091","7c1c075dd4e0","c0ce6146d147","94a5129835b7","5a41427364ee","2f2101cfd3e1","ab037e28af1c"]
 }
