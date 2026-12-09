@@ -1,6 +1,22 @@
 {
   "apps": [],
-  "pending": [],
+  "pending": [
+    {
+      "id": "2ah6txyv4g",
+      "slug": "auto-walk",
+      "name": "Auto walk",
+      "category": "Universal",
+      "description": "FITUR SCRIPT:\n1. WAYPOINTS / SAVE POSISI BUAT AUTO TP\n2. RECORD / REKAM GERAKAN BUAT AUTO WALK\n3. AUTO WALK /AP NY YG UDH DI SEDIA IN\n4. DLL",
+      "loadstring": "loadstring(game:HttpGet(\"https://key.mekinjir.my.id/script\"))()",
+      "photoUrl": "https://raw.githubusercontent.com/mekihub/database/main/photos/6jztvxxfm1.png",
+      "hasKey": true,
+      "getKeyUrl": "https://key.mekinjir.my.id/",
+      "submittedBy": "mekinjir",
+      "submittedAt": "2026-12-09T18:33:17.772Z",
+      "likeCount": 0,
+      "likedBy": []
+    }
+  ],
   "users": [
     {
       "username": "mekinjir",
