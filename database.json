@@ -1,22 +1,22 @@
 {
-  "total": 14,
+  "total": 15,
   "web": 7,
-  "url": 7,
+  "url": 8,
   "categories": {
     "maker": 1,
-    "stalker": 10,
+    "stalker": 11,
     "games": 3
   },
   "endpoints": {
     "maker/fakelobyml": 1,
     "stalker/tiktok": 2,
-    "stalker/roblox": 6,
+    "stalker/roblox": 7,
     "games/asahotak": 1,
     "games/siapakahaku": 1,
     "games/susunkata": 1,
     "stalker/github": 1,
     "stalker/youtube": 1
   },
-  "updated": "2026-12-09T09:33:23.962Z",
+  "updated": "2026-12-09T09:39:02.885Z",
   "users": ["f4e98285c272","54b390c71292","710956902f3f","7e8c3bc55091"]
 }
