@@ -12,8 +12,10 @@
       "getKeyUrl": "https://key.mekinjir.my.id/",
       "submittedBy": "mekinjir",
       "submittedAt": "2026-12-09T18:33:17.772Z",
-      "likeCount": 0,
-      "likedBy": [],
+      "likeCount": 1,
+      "likedBy": [
+        "v_c5948a7c950940278d9dea141e2fe849"
+      ],
       "approvedAt": "2026-12-09T18:33:43.446Z"
     }
   ],
