@@ -1,9 +1,9 @@
 {
-  "total": 39,
+  "total": 40,
   "web": 19,
-  "url": 20,
+  "url": 21,
   "categories": {
-    "maker": 9,
+    "maker": 10,
     "stalker": 18,
     "games": 5,
     "search": 1,
@@ -29,8 +29,8 @@
     "tools/emojigif": 1,
     "berita/antara": 1,
     "berita/ffnews": 1,
-    "maker/fakedana": 1
+    "maker/fakedana": 2
   },
-  "updated": "2026-12-09T13:46:57.325Z",
-  "users": ["f4e98285c272","54b390c71292","710956902f3f","7e8c3bc55091","7c1c075dd4e0","c0ce6146d147","94a5129835b7","5a41427364ee","2f2101cfd3e1","ab037e28af1c","889c6bd147cf","0b6289c97c42","2e38872bba02","856dc28efcf3"]
+  "updated": "2026-12-09T13:48:02.059Z",
+  "users": ["f4e98285c272","54b390c71292","710956902f3f","7e8c3bc55091","7c1c075dd4e0","c0ce6146d147","94a5129835b7","5a41427364ee","2f2101cfd3e1","ab037e28af1c","889c6bd147cf","0b6289c97c42","2e38872bba02","856dc28efcf3","38aa5ec4f644"]
 }
