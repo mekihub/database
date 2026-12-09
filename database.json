@@ -1,13 +1,15 @@
 {
-  "total": 1,
+  "total": 2,
   "web": 0,
-  "url": 1,
+  "url": 2,
   "categories": {
-    "maker": 1
+    "maker": 1,
+    "stalker": 1
   },
   "endpoints": {
-    "maker/fakelobyml": 1
+    "maker/fakelobyml": 1,
+    "stalker/tiktok": 1
   },
-  "updated": "2026-12-09T09:03:58.822Z",
+  "updated": "2026-12-09T09:04:22.517Z",
   "users": ["f4e98285c272"]
 }
