@@ -1,6 +1,5 @@
 {
-  "apps": [],
-  "pending": [
+  "apps": [
     {
       "id": "2ah6txyv4g",
       "slug": "auto-walk",
@@ -14,9 +13,11 @@
       "submittedBy": "mekinjir",
       "submittedAt": "2026-12-09T18:33:17.772Z",
       "likeCount": 0,
-      "likedBy": []
+      "likedBy": [],
+      "approvedAt": "2026-12-09T18:33:43.446Z"
     }
   ],
+  "pending": [],
   "users": [
     {
       "username": "mekinjir",
