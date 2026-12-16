@@ -1,10 +1,10 @@
 {
-  "total": 96,
-  "web": 53,
+  "total": 97,
+  "web": 54,
   "url": 43,
   "categories": {
     "maker": 49,
-    "stalker": 22,
+    "stalker": 23,
     "games": 5,
     "search": 1,
     "information": 3,
@@ -20,7 +20,7 @@
     "games/siapakahaku": 1,
     "games/susunkata": 1,
     "stalker/github": 3,
-    "stalker/youtube": 3,
+    "stalker/youtube": 4,
     "games/tekateki": 1,
     "maker/bratanime": 13,
     "search/tiktok": 1,
@@ -42,6 +42,6 @@
     "downloader/github": 1,
     "maker/iqc": 1
   },
-  "updated": "2026-12-16T13:43:33.006Z",
+  "updated": "2026-12-16T13:43:54.121Z",
   "users": ["f4e98285c272","54b390c71292","710956902f3f","7e8c3bc55091","7c1c075dd4e0","c0ce6146d147","94a5129835b7","5a41427364ee","2f2101cfd3e1","ab037e28af1c","889c6bd147cf","0b6289c97c42","2e38872bba02","856dc28efcf3","38aa5ec4f644","95d62e79b189","4c71849ac37f","ab7f65ce3bda","74d06722e15e","54a973ff1788","e69c47bfb1af","5c7e9801a66d","92c35e56c8ea","395b43234a47","363bb588a6b5","7db60b6b1535","724b421e499c","a8c5e57c6d65","c05b531b2abc","cd8e0a03bc6b","a99d9a2c6c6e"]
 }
