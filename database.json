@@ -1,12 +1,12 @@
 {
-  "total": 110,
+  "total": 112,
   "web": 59,
-  "url": 51,
+  "url": 53,
   "categories": {
     "maker": 49,
     "stalker": 26,
-    "games": 10,
-    "search": 6,
+    "games": 11,
+    "search": 7,
     "information": 3,
     "tools": 7,
     "berita": 4,
@@ -21,7 +21,7 @@
     "games/susunkata": 2,
     "stalker/github": 4,
     "stalker/youtube": 5,
-    "games/tekateki": 1,
+    "games/tekateki": 2,
     "maker/bratanime": 13,
     "search/tiktok": 2,
     "information/curs": 2,
@@ -41,13 +41,13 @@
     "downloader/aio": 4,
     "downloader/github": 1,
     "maker/iqc": 1,
-    "search/capcut": 1,
+    "search/capcut": 2,
     "search/github": 1,
     "search/spotify": 1,
     "search/youtube": 1,
     "games/islamic": 1,
     "games/tebakkimia": 1
   },
-  "updated": "2026-12-16T13:57:23.183Z",
+  "updated": "2026-12-16T13:57:31.465Z",
   "users": ["f4e98285c272","54b390c71292","710956902f3f","7e8c3bc55091","7c1c075dd4e0","c0ce6146d147","94a5129835b7","5a41427364ee","2f2101cfd3e1","ab037e28af1c","889c6bd147cf","0b6289c97c42","2e38872bba02","856dc28efcf3","38aa5ec4f644","95d62e79b189","4c71849ac37f","ab7f65ce3bda","74d06722e15e","54a973ff1788","e69c47bfb1af","5c7e9801a66d","92c35e56c8ea","395b43234a47","363bb588a6b5","7db60b6b1535","724b421e499c","a8c5e57c6d65","c05b531b2abc","cd8e0a03bc6b","a99d9a2c6c6e","e8526295aae9","c840ab475a4d","86ddf5696876","beda7894dbde","c0fdaadb7c4e"]
 }
